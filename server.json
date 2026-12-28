@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.yomogi/yomogi-mcp",
+  "title": "Yomogi",
+  "description": "Read-only guides to official Yomogi desktop features, shortcuts, privacy and team administration.",
+  "version": "0.1.0",
+  "websiteUrl": "https://yomogi.ai",
+  "icons": [{ "src": "https://yomogi.ai/icon-512.png", "mimeType": "image/png" }],
+  "repository": { "url": "https://github.com/n-asuy/yomogi-mcp", "source": "github" },
+  "remotes": [{ "type": "streamable-http", "url": "https://yomogi.ai/mcp" }]
+}

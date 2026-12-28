@@ -1,0 +1,14 @@
+{
+  "name": "yomogi-mcp",
+  "version": "0.1.0",
+  "mcpName": "ai.yomogi/yomogi-mcp",
+  "description": "Read-only guides to official Yomogi desktop features, shortcuts, privacy and team administration.",
+  "homepage": "https://yomogi.ai",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "bin": { "yomogi-mcp": "./bin/yomogi-mcp.mjs" },
+  "files": ["bin", "src", "server.json", "gemini-extension.json", "README.md", "LICENSE"],
+  "repository": { "type": "git", "url": "git+https://github.com/n-asuy/yomogi-mcp.git" },
+  "scripts": { "start": "node ./bin/yomogi-mcp.mjs", "test": "node --test ./tests/*.test.mjs" }
+}

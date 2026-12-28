@@ -1,0 +1,8 @@
+{
+  "name": "yomogi-mcp",
+  "version": "0.1.0",
+  "description": "Read-only guides to official Yomogi desktop features, shortcuts, privacy and team administration.",
+  "mcpServers": {
+    "yomogi": { "httpUrl": "https://yomogi.ai/mcp" }
+  }
+}
