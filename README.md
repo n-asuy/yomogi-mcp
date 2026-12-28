@@ -1,5 +1,7 @@
 # yomogi-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-n-asuy-yomogi-mcp-f3f1fdc8/badge.svg)](https://www.tensorblock.co/mcp/servers/github-n-asuy-yomogi-mcp-f3f1fdc8)
+
 [Yomogi](https://yomogi.ai) · [Meeting recording](https://yomogi.ai/#recording) · [Voice typing](https://yomogi.ai/#voice-typing) · [Data ownership](https://yomogi.ai/#ownership) · [Teams](https://yomogi.ai/#teams)
 
 Read-only guides to official Yomogi desktop features, shortcuts, privacy and team administration.
